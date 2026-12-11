@@ -1,0 +1,35 @@
+<!DOCTYPE HTML>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<title>Inicial</title>
+</head>
+
+<link rel= "stylesheet" tyoe="text/css"
+href="style.css">
+
+<body>
+<h1>Produtos e técnicas</h1>
+<h3>Conheça alguns itens que aparecem em uma nécessaire.</h3>
+<h2>Produtos bastante conhecidos</h2>
+
+<p>Base:produto que ajuda a uniformizar a aparência da pele.</li>
+<p>Corretivo: usado para corrigir ou iluminar algumas áreas.</li>
+<p>Blush: acrescenta cor às maçãs do rosto.</li>
+<p>Sombra: permite criar diferentes cores e efeitos nos olhos.</li>
+<p>Máscara de cílios: destaca os cílios.</li>
+<p>Batom: adiciona cor aos lábios.</li>
+
+
+<img src="makeup.jpg">
+
+<h1>Vídeo sobre maquiagem</h1>
+<h3>Aqui está um tutorial para você brilhar na hora
+de fazer sua make.</h3>
+<video src="tecnicas de maquiagem.mp4" width="360" height="320" controls>
+
+<footer> Feito por Lara Kelly </footer>
+</body>
+
+<body/>
+</html>
